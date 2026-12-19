@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm Aryan 👋
 
-<!--
-**Mr-Sonkar/Mr-Sonkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer & Designer based in Mumbai, India.
 
-Here are some ideas to get you started:
+I build interactive websites, thoughtful interfaces
+and full-stack applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- Frontend — Next.js, React, TypeScript
+- Backend — Java, Spring Boot
+- Database — MySQL, PostgreSQL, MongoDB
+- Tools — Git, Docker, Vercel
+
+### Let's Connect
+
+🌐 [Portfolio](https://aryansonkar.me)
+💼 [LinkedIn](https://www.linkedin.com/in/sonkararyan)
